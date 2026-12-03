@@ -1,0 +1,345 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\cities-skyline-politics-mod\\ui\\votertraitspanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|solutionrelative:cities-skyline-politics-mod\\ui\\votertraitspanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\cities-skyline-politics-mod\\ui\\cabinetpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|solutionrelative:cities-skyline-politics-mod\\ui\\cabinetpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\cities-skyline-politics-mod\\engine\\cabinetengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|solutionrelative:cities-skyline-politics-mod\\engine\\cabinetengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\cities-skyline-politics-mod\\engine\\caucusengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|solutionrelative:cities-skyline-politics-mod\\engine\\caucusengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\cities-skyline-politics-mod\\data\\partycaucus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|solutionrelative:cities-skyline-politics-mod\\data\\partycaucus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\cities-skyline-politics-mod\\ui\\livegrievancepanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|solutionrelative:cities-skyline-politics-mod\\ui\\livegrievancepanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\cities-skyline-politics-mod\\engine\\parliament.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|solutionrelative:cities-skyline-politics-mod\\engine\\parliament.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\cities-skyline-politics-mod\\data\\politicssaveblob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|solutionrelative:cities-skyline-politics-mod\\data\\politicssaveblob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\cities-skyline-politics-mod\\engine\\electionarchive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|solutionrelative:cities-skyline-politics-mod\\engine\\electionarchive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\cities-skyline-politics-mod\\data\\politicsstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|solutionrelative:cities-skyline-politics-mod\\data\\politicsstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\cities-skyline-politics-mod\\harmony\\infraspendingpatches.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|solutionrelative:cities-skyline-politics-mod\\harmony\\infraspendingpatches.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Logic\\CapitalPrograms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Cities-Skyline-Politics-Mod\\Logic\\CapitalPrograms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\cities-skyline-politics-mod\\ui\\policybillpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|solutionrelative:cities-skyline-politics-mod\\ui\\policybillpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\cities-skyline-politics-mod\\mod\\politicsthreading.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|solutionrelative:cities-skyline-politics-mod\\mod\\politicsthreading.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\cities-skyline-politics-mod\\engine\\electionengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|solutionrelative:cities-skyline-politics-mod\\engine\\electionengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\cities-skyline-politics-mod\\engine\\grievances.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|solutionrelative:cities-skyline-politics-mod\\engine\\grievances.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\cities-skyline-politics-mod\\ui\\politicspanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|solutionrelative:cities-skyline-politics-mod\\ui\\politicspanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\cities-skyline-politics-mod\\ui\\budgetpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|solutionrelative:cities-skyline-politics-mod\\ui\\budgetpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\cities-skyline-politics-mod\\engine\\adaptiveai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|solutionrelative:cities-skyline-politics-mod\\engine\\adaptiveai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\cities-skyline-politics-mod\\harmony\\harmonypatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B5B24CE-57B8-443E-AEB9-D498F06477A8}|Cities-Skyline-Politics-Mod\\Cities-Skyline-Politics-Mod.csproj|solutionrelative:cities-skyline-politics-mod\\harmony\\harmonypatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VoterTraitsPanel.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\UI\\VoterTraitsPanel.cs",
+              "RelativeDocumentMoniker": "Cities-Skyline-Politics-Mod\\UI\\VoterTraitsPanel.cs",
+              "ToolTip": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\UI\\VoterTraitsPanel.cs",
+              "RelativeToolTip": "Cities-Skyline-Politics-Mod\\UI\\VoterTraitsPanel.cs",
+              "ViewState": "AgIAADMBAAAAAAAAAAAiwD0BAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T03:59:57.256Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CabinetPanel.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\UI\\CabinetPanel.cs",
+              "RelativeDocumentMoniker": "Cities-Skyline-Politics-Mod\\UI\\CabinetPanel.cs",
+              "ToolTip": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\UI\\CabinetPanel.cs",
+              "RelativeToolTip": "Cities-Skyline-Politics-Mod\\UI\\CabinetPanel.cs",
+              "ViewState": "AgIAAHsCAAAAAAAAAAAiwIICAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T13:22:25.157Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CapitalPrograms.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Logic\\CapitalPrograms.cs",
+              "RelativeDocumentMoniker": "Cities-Skyline-Politics-Mod\\Logic\\CapitalPrograms.cs",
+              "ToolTip": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Logic\\CapitalPrograms.cs",
+              "RelativeToolTip": "Cities-Skyline-Politics-Mod\\Logic\\CapitalPrograms.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAIwAwAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-18T11:44:34.988Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CabinetEngine.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Engine\\CabinetEngine.cs",
+              "RelativeDocumentMoniker": "Cities-Skyline-Politics-Mod\\Engine\\CabinetEngine.cs",
+              "ToolTip": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Engine\\CabinetEngine.cs",
+              "RelativeToolTip": "Cities-Skyline-Politics-Mod\\Engine\\CabinetEngine.cs",
+              "ViewState": "AgIAAKAIAAAAAAAAAAAewNkIAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T05:04:40.412Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PartyCaucus.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Data\\PartyCaucus.cs",
+              "RelativeDocumentMoniker": "Cities-Skyline-Politics-Mod\\Data\\PartyCaucus.cs",
+              "ToolTip": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Data\\PartyCaucus.cs",
+              "RelativeToolTip": "Cities-Skyline-Politics-Mod\\Data\\PartyCaucus.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAkwKUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-23T11:24:12.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CaucusEngine.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Engine\\CaucusEngine.cs",
+              "RelativeDocumentMoniker": "Cities-Skyline-Politics-Mod\\Engine\\CaucusEngine.cs",
+              "ToolTip": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Engine\\CaucusEngine.cs",
+              "RelativeToolTip": "Cities-Skyline-Politics-Mod\\Engine\\CaucusEngine.cs",
+              "ViewState": "AgIAAMsAAAAAAAAAAAAUwNIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-23T08:07:19.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LiveGrievancePanel.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\UI\\LiveGrievancePanel.cs",
+              "RelativeDocumentMoniker": "Cities-Skyline-Politics-Mod\\UI\\LiveGrievancePanel.cs",
+              "ToolTip": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\UI\\LiveGrievancePanel.cs",
+              "RelativeToolTip": "Cities-Skyline-Politics-Mod\\UI\\LiveGrievancePanel.cs",
+              "ViewState": "AgIAAMwAAAAAAAAAAAAIwNwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-23T07:34:57.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PolicyBillPanel.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\UI\\PolicyBillPanel.cs",
+              "RelativeDocumentMoniker": "Cities-Skyline-Politics-Mod\\UI\\PolicyBillPanel.cs",
+              "ToolTip": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\UI\\PolicyBillPanel.cs",
+              "RelativeToolTip": "Cities-Skyline-Politics-Mod\\UI\\PolicyBillPanel.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAkwL4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-18T04:25:01.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PoliticsState.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Data\\PoliticsState.cs",
+              "RelativeDocumentMoniker": "Cities-Skyline-Politics-Mod\\Data\\PoliticsState.cs",
+              "ToolTip": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Data\\PoliticsState.cs",
+              "RelativeToolTip": "Cities-Skyline-Politics-Mod\\Data\\PoliticsState.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAASwFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-18T02:53:33.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PoliticsThreading.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Mod\\PoliticsThreading.cs",
+              "RelativeDocumentMoniker": "Cities-Skyline-Politics-Mod\\Mod\\PoliticsThreading.cs",
+              "ToolTip": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Mod\\PoliticsThreading.cs",
+              "RelativeToolTip": "Cities-Skyline-Politics-Mod\\Mod\\PoliticsThreading.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwAYAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-18T02:52:49.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ElectionEngine.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Engine\\ElectionEngine.cs",
+              "RelativeDocumentMoniker": "Cities-Skyline-Politics-Mod\\Engine\\ElectionEngine.cs",
+              "ToolTip": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Engine\\ElectionEngine.cs",
+              "RelativeToolTip": "Cities-Skyline-Politics-Mod\\Engine\\ElectionEngine.cs",
+              "ViewState": "AgIAAEMEAAAAAAAAAAAIwEgEAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-06T14:32:48.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PoliticsPanel.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\UI\\PoliticsPanel.cs",
+              "RelativeDocumentMoniker": "Cities-Skyline-Politics-Mod\\UI\\PoliticsPanel.cs",
+              "ToolTip": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\UI\\PoliticsPanel.cs",
+              "RelativeToolTip": "Cities-Skyline-Politics-Mod\\UI\\PoliticsPanel.cs",
+              "ViewState": "AgIAAOABAAAAAAAAAAAjwOsBAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-25T10:36:40.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PoliticsSaveBlob.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Data\\PoliticsSaveBlob.cs",
+              "RelativeDocumentMoniker": "Cities-Skyline-Politics-Mod\\Data\\PoliticsSaveBlob.cs",
+              "ToolTip": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Data\\PoliticsSaveBlob.cs",
+              "RelativeToolTip": "Cities-Skyline-Politics-Mod\\Data\\PoliticsSaveBlob.cs",
+              "ViewState": "AgIAABIBAAAAAAAAAAAkwBgBAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T09:54:59.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Parliament.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Engine\\Parliament.cs",
+              "RelativeDocumentMoniker": "Cities-Skyline-Politics-Mod\\Engine\\Parliament.cs",
+              "ToolTip": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Engine\\Parliament.cs",
+              "RelativeToolTip": "Cities-Skyline-Politics-Mod\\Engine\\Parliament.cs",
+              "ViewState": "AgIAAOoBAAAAAAAAAAAkwPABAAB1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T10:06:39.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ElectionArchive.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Engine\\ElectionArchive.cs",
+              "RelativeDocumentMoniker": "Cities-Skyline-Politics-Mod\\Engine\\ElectionArchive.cs",
+              "ToolTip": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Engine\\ElectionArchive.cs",
+              "RelativeToolTip": "Cities-Skyline-Politics-Mod\\Engine\\ElectionArchive.cs",
+              "ViewState": "AgIAAFEBAAAAAAAAAAAjwFgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-22T06:19:00.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "InfraSpendingPatches.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Harmony\\InfraSpendingPatches.cs",
+              "RelativeDocumentMoniker": "Cities-Skyline-Politics-Mod\\Harmony\\InfraSpendingPatches.cs",
+              "ToolTip": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Harmony\\InfraSpendingPatches.cs",
+              "RelativeToolTip": "Cities-Skyline-Politics-Mod\\Harmony\\InfraSpendingPatches.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAYAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T07:40:35.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Grievances.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Engine\\Grievances.cs",
+              "RelativeDocumentMoniker": "Cities-Skyline-Politics-Mod\\Engine\\Grievances.cs",
+              "ToolTip": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Engine\\Grievances.cs",
+              "RelativeToolTip": "Cities-Skyline-Politics-Mod\\Engine\\Grievances.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAL4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-09T03:37:51.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BudgetPanel.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\UI\\BudgetPanel.cs",
+              "RelativeDocumentMoniker": "Cities-Skyline-Politics-Mod\\UI\\BudgetPanel.cs",
+              "ToolTip": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\UI\\BudgetPanel.cs",
+              "RelativeToolTip": "Cities-Skyline-Politics-Mod\\UI\\BudgetPanel.cs",
+              "ViewState": "AgIAANEAAAAAAAAAAAAgwKwAAACJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-07T02:24:06.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "HarmonyPatcher.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Harmony\\HarmonyPatcher.cs",
+              "RelativeDocumentMoniker": "Cities-Skyline-Politics-Mod\\Harmony\\HarmonyPatcher.cs",
+              "ToolTip": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Harmony\\HarmonyPatcher.cs",
+              "RelativeToolTip": "Cities-Skyline-Politics-Mod\\Harmony\\HarmonyPatcher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-07T09:47:55.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AdaptiveAI.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Engine\\AdaptiveAI.cs",
+              "RelativeDocumentMoniker": "Cities-Skyline-Politics-Mod\\Engine\\AdaptiveAI.cs",
+              "ToolTip": "C:\\Users\\kavin\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Addons\\Mods\\Cities-Skyline-Politics-Mod-main\\Cities-Skyline-Politics-Mod\\Engine\\AdaptiveAI.cs",
+              "RelativeToolTip": "Cities-Skyline-Politics-Mod\\Engine\\AdaptiveAI.cs",
+              "ViewState": "AgIAAJsAAAAAAAAAAAApwLMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-06T14:39:29.298Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
