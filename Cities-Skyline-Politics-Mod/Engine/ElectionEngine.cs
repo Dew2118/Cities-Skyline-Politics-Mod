@@ -123,18 +123,15 @@ namespace PoliticsMod
                 float u = 1f / PartyCountRef.Value;
                 for (int i = 0; i < st.CurrentSupport.Length; i++) st.CurrentSupport[i] = u;
             }
-
             int days = (int)RuntimeConfig.CampaignLengthDays;
             string toastMsg = force
                 ? "Snap election called! Campaign runs for " + days + " days."
                 : "Campaign begins - elections in " + days + " days";
             ShowToast(toastMsg);
-
             string newsMsg = force
                 ? "Snap election called! Campaign runs for " + days + " days. #Vote"
                 : "Campaign season begins! Elections in " + days + " days. #Vote";
             PostChirp("City News", newsMsg, 1u);
-
             if (!DebugFlags.MinimalChirps)
             {
                 for (int i = 0; i < Config.Parties.Length; i++)
@@ -521,7 +518,6 @@ namespace PoliticsMod
         private static void FormCoalition(ElectionResult result)
         {
             var st = PoliticsState.Instance;
-
             var parties = new List<int>();
             for (int i = 0; i < st.CurrentSeats.Length; i++) parties.Add(i);
             parties.Sort((a, b) => st.CurrentSeats[b].CompareTo(st.CurrentSeats[a]));
@@ -992,12 +988,10 @@ namespace PoliticsMod
                 seats[i] = (int)Math.Floor(quotas[i]);
                 allocated += seats[i];
             }
-
             var remainders = new List<KeyValuePair<int, float>>();
             for (int i = 0; i < shares.Length; i++)
                 remainders.Add(new KeyValuePair<int, float>(i, quotas[i] - seats[i]));
             remainders.Sort((a, b) => b.Value.CompareTo(a.Value));
-
             int idx = 0;
             while (allocated < totalSeats && idx < remainders.Count)
             {
@@ -1256,7 +1250,6 @@ namespace PoliticsMod
                 case 1: econ += VoterTraits.BiasWealthMedium; break;
                 default: econ += VoterTraits.BiasWealthHigh;   break;
             }
-
             econ += employed ? VoterTraits.BiasEmployed : VoterTraits.BiasUnemployed;
             if (ageGroup == Citizen.AgeGroup.Young)       econ += VoterTraits.BiasYoung;
             else if (ageGroup == Citizen.AgeGroup.Adult)  econ += VoterTraits.BiasAdult;
@@ -1288,7 +1281,6 @@ namespace PoliticsMod
             float bestScore = float.MinValue;
             Grievance bestReason = Grievance.None;
             int np = Config.Parties.Length;
-
             for (int i = 0; i < np; i++)
             {
                 var party = Config.Parties[i];

@@ -1,181 +1,163 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
-  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
-  <PropertyGroup>
-    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
-    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{4B5B24CE-57B8-443E-AEB9-D498F06477A8}</ProjectGuid>
-    <OutputType>Library</OutputType>
-    <AppDesignerFolder>Properties</AppDesignerFolder>
-    <RootNamespace>Cities-Skyline-Politics-Mod</RootNamespace>
-    <AssemblyName>Cities-Skyline-Politics-Mod</AssemblyName>
-    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
-    <FileAlignment>512</FileAlignment>
-    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
-  </PropertyGroup>
-  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
-    <PlatformTarget>AnyCPU</PlatformTarget>
-    <DebugSymbols>true</DebugSymbols>
-    <DebugType>full</DebugType>
-    <Optimize>false</Optimize>
-    <OutputPath>$(LOCALAPPDATA)\Colossal Order\Cities_Skylines\Addons\Mods\Cities-Skyline-Politics-Mod-main\</OutputPath>
-    <DefineConstants>DEBUG;TRACE</DefineConstants>
-    <ErrorReport>prompt</ErrorReport>
-    <WarningLevel>4</WarningLevel>
-  </PropertyGroup>
-  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
-    <PlatformTarget>AnyCPU</PlatformTarget>
-    <DebugType>pdbonly</DebugType>
-    <Optimize>true</Optimize>
-    <OutputPath>$(LOCALAPPDATA)\Colossal Order\Cities_Skylines\Addons\Mods\Cities-Skyline-Politics-Mod-main\</OutputPath>
-    <DefineConstants>TRACE</DefineConstants>
-    <ErrorReport>prompt</ErrorReport>
-    <WarningLevel>4</WarningLevel>
-  </PropertyGroup>
-  <ItemGroup>
-    <Reference Include="0Harmony, Version=2.0.1.0, Culture=neutral, processorArchitecture=MSIL">
-      <HintPath>..\packages\Lib.Harmony.2.0.1\lib\net35\0Harmony.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Assembly-CSharp">
-      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\Assembly-CSharp.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Assembly-CSharp-firstpass">
-      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\Assembly-CSharp-firstpass.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="ColossalManaged">
-      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\ColossalManaged.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="EOSSDK">
-      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\EOSSDK.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="ICities">
-      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\ICities.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="ICSharpCode.SharpZipLib">
-      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\ICSharpCode.SharpZipLib.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Mono.Posix">
-      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\Mono.Posix.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Mono.Security">
-      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\Mono.Security.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="mscorlib">
-      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\mscorlib.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="PopsApiWrapper">
-      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\PopsApiWrapper.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="System" />
-    <Reference Include="System.Configuration">
-      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\System.Configuration.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="System.Core" />
-    <Reference Include="System.Data" />
-    <Reference Include="System.Security">
-      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\System.Security.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="System.Xml" />
-    <Reference Include="UnityEngine">
-      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\UnityEngine.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="UnityEngine.Networking">
-      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\UnityEngine.Networking.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="UnityEngine.UI">
-      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\UnityEngine.UI.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-  </ItemGroup>
-  <ItemGroup>
-  
-    <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="Chirper\PoliticsChirpMessage.cs" />
-    <Compile Include="Config\Config.cs" />
-    <Compile Include="Config\ModSettings.cs" />
-    <Compile Include="Config\RuntimeConfig.cs" />
-    <Compile Include="Config\VoterTraits.cs" />
-    <Compile Include="Data\ElectionResult.cs" />
-    <Compile Include="Data\Enums.cs" />
-    <Compile Include="Data\MemberOfParliament.cs" />
-    <Compile Include="Data\PartyBlob.cs" />
-    <Compile Include="Data\PartyCaucus.cs" />
-    <Compile Include="Data\PartyCountRef.cs" />
-    <Compile Include="Data\PartyDef.cs" />
-    <Compile Include="Data\PolicyModifiers.cs" />
-    <Compile Include="Data\PoliticsSaveBlob.cs" />
-    <Compile Include="Data\PoliticsState.cs" />
-    <Compile Include="Data\ParliamentaryRecords.cs" />
-    <Compile Include="Engine\AdaptiveAI.cs" />
-    <Compile Include="Engine\CampaignFinance.cs" />
-    <Compile Include="Engine\CitizenManagerUtil.cs" />
-    <Compile Include="Engine\ElectionEngine.cs" />
-    <Compile Include="Engine\ElectionArchive.cs" />
-    <Compile Include="Engine\Grievances.cs" />
-    <Compile Include="Engine\OpinionPolling.cs" />
-    <Compile Include="Engine\PoliticalTrends.cs" />
-    <Compile Include="Engine\Parliament.cs" />
-    <Compile Include="Engine\CapitalPrograms.cs" />
-    <Compile Include="Engine\CapitalProgramDefinitions.cs" />
-    <Compile Include="Engine\CaucusEngine.cs" />
-    <Compile Include="Engine\CabinetEngine.cs" />
-    <Compile Include="Harmony\InfraSpendingPatches.cs" />
-    <Compile Include="Harmony\BuildingAI_GetColor_Patch.cs" />
-    <Compile Include="Harmony\HarmonyPatcher.cs" />
-    <Compile Include="Localization\L10n.cs" />
-    <Compile Include="Localization\L10nKeys.cs" />
-    <Compile Include="Localization\Language.cs" />
-    <Compile Include="Localization\Languages\En.cs" />
-    <Compile Include="Localization\Languages\Ja.cs" />
-    <Compile Include="Localization\Languages\Pt.cs" />
-    <Compile Include="Localization\Languages\Ru.cs" />
-    <Compile Include="Localization\Languages\Zh.cs" />
-    <Compile Include="Mod\DebugFlags.cs" />
-    <Compile Include="Mod\PoliticsLoadingExt.cs" />
-    <Compile Include="Mod\PoliticsSerialization.cs" />
-    <Compile Include="Mod\PoliticsThreading.cs" />
-    <Compile Include="Mod\PoliticsUserMod.cs" />
-    <Compile Include="UI\ElectionStatsPanel.cs" />
-    <Compile Include="UI\HemicycleView.cs" />
-    <Compile Include="UI\LiveGrievancePanel.cs" />
-    <Compile Include="UI\OpinionPollingPanel.cs" />
-    <Compile Include="UI\PartyEditorPanel.cs" />
-    <Compile Include="UI\PartyLegendRow.cs" />
-    <Compile Include="UI\PoliticsInfoViewButton.cs" />
-    <Compile Include="UI\PoliticsOverlay.cs" />
-    <Compile Include="UI\PolicyBillPanel.cs" />
-    <Compile Include="UI\InfraTrackerUI.cs" />
-    <Compile Include="UI\PoliticsPanel.cs" />
-    <Compile Include="UI\CoalitionFormPanel.cs" />
-    <Compile Include="UI\CabinetPanel.cs" />
-    <Compile Include="UI\CampaignFinancePanel.cs" />
-    <Compile Include="UI\BudgetPanel.cs" />
-    <Compile Include="UI\UIHelpers.cs" />
-    <Compile Include="UI\VoterTraitsPanel.cs" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="packages.config" />
-  </ItemGroup>
-  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
-  
-  <!-- Remove bundled Harmony from game output but preserve the sibling NuGet packages needed for compilation. -->
-  <Target Name="RemoveNuGetPackagesFromOutput" AfterTargets="Build">
-    <Delete Files="$(TargetDir)0Harmony.dll" ContinueOnError="true" />
-    <Message Text="[PoliticsMod Build Pipeline] Removed bundled 0Harmony.dll from mod output directory." Importance="high" />
-  </Target>
+    <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props"
+            Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')"/>
+    <PropertyGroup>
+        <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+        <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+        <ProjectGuid>{4B5B24CE-57B8-443E-AEB9-D498F06477A8}</ProjectGuid>
+        <OutputType>Library</OutputType>
+        <AppDesignerFolder>Properties</AppDesignerFolder>
+        <RootNamespace>Cities-Skyline-Politics-Mod</RootNamespace>
+        <AssemblyName>Cities-Skyline-Politics-Mod</AssemblyName>
+        <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+        <FileAlignment>512</FileAlignment>
+        <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    </PropertyGroup>
+    <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+        <PlatformTarget>AnyCPU</PlatformTarget>
+        <DebugSymbols>true</DebugSymbols>
+        <DebugType>full</DebugType>
+        <Optimize>false</Optimize>
+        <OutputPath>$(LOCALAPPDATA)\Colossal Order\Cities_Skylines\Addons\Mods\PoliticsMod\</OutputPath>
+        <DefineConstants>DEBUG;TRACE</DefineConstants>
+        <ErrorReport>prompt</ErrorReport>
+        <WarningLevel>4</WarningLevel>
+    </PropertyGroup>
+    <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+        <PlatformTarget>AnyCPU</PlatformTarget>
+        <DebugType>pdbonly</DebugType>
+        <Optimize>true</Optimize>
+        <OutputPath>$(LOCALAPPDATA)\Colossal Order\Cities_Skylines\Addons\Mods\PoliticsMod\</OutputPath>
+        <DefineConstants>TRACE</DefineConstants>
+        <ErrorReport>prompt</ErrorReport>
+        <WarningLevel>4</WarningLevel>
+    </PropertyGroup>
+    <ItemGroup>
+        <Reference Include="0Harmony, Version=2.4.2.0, Culture=neutral, processorArchitecture=MSIL">
+          <HintPath>..\packages\Lib.Harmony.2.4.2\lib\net35\0Harmony.dll</HintPath>
+          <Private>False</Private>
+        </Reference>
+        <Reference Include="Assembly-CSharp">
+          <HintPath>D:\Apps\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\Assembly-CSharp.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="Assembly-CSharp-firstpass">
+          <HintPath>D:\Apps\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\Assembly-CSharp-firstpass.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="ColossalManaged">
+          <HintPath>D:\Apps\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\ColossalManaged.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="EOSSDK">
+          <HintPath>D:\Apps\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\EOSSDK.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="ICities">
+          <HintPath>D:\Apps\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\ICities.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="ICSharpCode.SharpZipLib">
+          <HintPath>D:\Apps\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\ICSharpCode.SharpZipLib.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="Mono.Posix">
+          <HintPath>D:\Apps\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\Mono.Posix.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="Mono.Security">
+          <HintPath>D:\Apps\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\Mono.Security.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="mscorlib">
+          <HintPath>D:\Apps\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\mscorlib.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="PopsApiWrapper">
+          <HintPath>D:\Apps\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\PopsApiWrapper.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="System"/>
+        <Reference Include="System.Configuration">
+          <HintPath>D:\Apps\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\System.Configuration.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="System.Core"/>
+        <Reference Include="System.Data"/>
+        <Reference Include="System.Security">
+          <HintPath>D:\Apps\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\System.Security.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="System.Xml"/>
+        <Reference Include="UnityEngine">
+          <HintPath>D:\Apps\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\UnityEngine.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="UnityEngine.Networking">
+          <HintPath>D:\Apps\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\UnityEngine.Networking.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="UnityEngine.UI">
+          <HintPath>D:\Apps\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\UnityEngine.UI.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+    </ItemGroup>
+    <ItemGroup>
+        <Compile Include="Properties\AssemblyInfo.cs"/>
+        <Compile Include="Chirper\PoliticsChirpMessage.cs"/>
+        <Compile Include="Config\Config.cs"/>
+        <Compile Include="Config\ModSettings.cs"/>
+        <Compile Include="Config\RuntimeConfig.cs"/>
+        <Compile Include="Config\VoterTraits.cs"/>
+        <Compile Include="Data\ElectionResult.cs"/>
+        <Compile Include="Data\Enums.cs"/>
+        <Compile Include="Data\PartyBlob.cs"/>
+        <Compile Include="Data\PartyCountRef.cs"/>
+        <Compile Include="Data\PartyDef.cs"/>
+        <Compile Include="Data\PolicyModifiers.cs"/>
+        <Compile Include="Data\PoliticsSaveBlob.cs"/>
+        <Compile Include="Data\PoliticsState.cs"/>
+        <Compile Include="Engine\CitizenManagerUtil.cs"/>
+        <Compile Include="Engine\ElectionEngine.cs"/>
+        <Compile Include="Engine\Grievances.cs"/>
+        <Compile Include="Engine\OpinionPolling.cs"/>
+        <Compile Include="Harmony\BuildingAI_GetColor_Patch.cs"/>
+        <Compile Include="Harmony\HarmonyPatcher.cs"/>
+        <Compile Include="Localization\L10n.cs"/>
+        <Compile Include="Localization\L10nKeys.cs"/>
+        <Compile Include="Localization\Language.cs"/>
+        <Compile Include="Localization\Languages\En.cs"/>
+        <Compile Include="Localization\Languages\Ja.cs"/>
+        <Compile Include="Localization\Languages\Pt.cs"/>
+        <Compile Include="Localization\Languages\Ru.cs"/>
+        <Compile Include="Localization\Languages\Zh.cs"/>
+        <Compile Include="Mod\DebugFlags.cs"/>
+        <Compile Include="Mod\PoliticsLoadingExt.cs"/>
+        <Compile Include="Mod\PoliticsSerialization.cs"/>
+        <Compile Include="Mod\PoliticsThreading.cs"/>
+        <Compile Include="Mod\PoliticsUserMod.cs"/>
+        <Compile Include="UI\ElectionStatsPanel.cs"/>
+        <Compile Include="UI\HemicycleView.cs"/>
+        <Compile Include="UI\OpinionPollingPanel.cs"/>
+        <Compile Include="UI\PartyEditorPanel.cs"/>
+        <Compile Include="UI\PartyLegendRow.cs"/>
+        <Compile Include="UI\PoliticsInfoViewButton.cs"/>
+        <Compile Include="UI\PoliticsOverlay.cs"/>
+        <Compile Include="UI\PoliticsPanel.cs"/>
+        <Compile Include="UI\UIHelpers.cs"/>
+        <Compile Include="UI\VoterTraitsPanel.cs"/>
+    </ItemGroup>
+    <ItemGroup>
+      <None Include="packages.config" />
+    </ItemGroup>
+    <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
+    <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+         Other similar extension points exist, see Microsoft.Common.targets.
+    <Target Name="BeforeBuild">
+    </Target>
+    <Target Name="AfterBuild">
+    </Target>
+    -->
+
 </Project>

@@ -149,7 +149,6 @@ namespace PoliticsMod
             PoliticsUserMod.Log("Stats.Refresh: st=" + (st == null ? "null" : "ok") +
                                 " History=" + (st == null ? -1 : st.History.Count) +
                                 " LastResult=" + (st == null || st.LastResult == null ? "null" : "set"));
-
             if (st != null && st.LastResult == null && st.History != null && st.History.Count > 0)
             {
                 st.LastResult = st.History[st.History.Count - 1];

@@ -1,4 +1,4 @@
-# Politics & Elections Mod LOCAL
+# Politics & Elections Mod
 
 Citizens vote, parties form coalitions, and the winning coalition actually changes your city.
 

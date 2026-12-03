@@ -808,7 +808,6 @@ namespace PoliticsMod
                     Parties.Add(pb);
                 }
             }
-
             if (s.version >= 4)
             {
                 int vl = s.ReadInt32();

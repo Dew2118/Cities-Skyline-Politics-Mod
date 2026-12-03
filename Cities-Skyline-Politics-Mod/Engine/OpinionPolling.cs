@@ -55,7 +55,6 @@ namespace PoliticsMod
             var sample = new PollSample { DayIndex = dayIndex, ShareByParty = share };
             History.Add(sample);
             LastPolledDay = dayIndex;
-
             // Trim: drop any entry older than MaxHistoryDays relative to now.
             int cutoff = dayIndex - MaxHistoryDays + 1;
             while (History.Count > 0 && History[0].DayIndex < cutoff) History.RemoveAt(0);
