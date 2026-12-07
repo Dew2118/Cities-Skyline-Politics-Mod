@@ -132,6 +132,81 @@ namespace PoliticsMod
 
             applyShift(g1);
             applyShift(g2);
+
+            ReinInOverpromise(party);
+        }
+
+        private struct PlatformLine
+        {
+            public int Value;
+            public float Excess;
+            public bool IsTax;
+            public Action<int> Set;
+        }
+
+        /// <summary>
+        /// Pulls a party's maxed-out promises back toward what voters find
+        /// believable. Each party tolerates roughly one maxed-out line, with
+        /// some spread, and gives up whichever lines chance picks.
+        /// </summary>
+        private static void ReinInOverpromise(PartyDef party)
+        {
+            var m = party.Modifiers;
+            if (m == null) return;
+
+            float tolerated = Grievances.OverpromiseFreeLines *
+                (0.5f + 0.8f * (float)ElectionEngine.Rng.NextDouble());
+
+            var lines = new List<PlatformLine>();
+            AddLine(lines, m.BudgetDeltaEducation, false, v => m.BudgetDeltaEducation = v);
+            AddLine(lines, m.BudgetDeltaHealth, false, v => m.BudgetDeltaHealth = v);
+            AddLine(lines, m.BudgetDeltaPolice, false, v => m.BudgetDeltaPolice = v);
+            AddLine(lines, m.BudgetDeltaTransport, false, v => m.BudgetDeltaTransport = v);
+            AddLine(lines, m.BudgetDeltaBeautification, false, v => m.BudgetDeltaBeautification = v);
+            AddLine(lines, m.BudgetDeltaGarbage, false, v => m.BudgetDeltaGarbage = v);
+            AddLine(lines, m.BudgetDeltaWater, false, v => m.BudgetDeltaWater = v);
+            AddLine(lines, m.BudgetDeltaElectricity, false, v => m.BudgetDeltaElectricity = v);
+            AddLine(lines, m.BudgetDeltaFire, false, v => m.BudgetDeltaFire = v);
+            AddLine(lines, m.BudgetDeltaRoads, false, v => m.BudgetDeltaRoads = v);
+            AddLine(lines, m.BudgetDeltaIndustry, false, v => m.BudgetDeltaIndustry = v);
+            AddLine(lines, m.TaxDeltaRes, true, v => m.TaxDeltaRes = v);
+            AddLine(lines, m.TaxDeltaCom, true, v => m.TaxDeltaCom = v);
+            AddLine(lines, m.TaxDeltaInd, true, v => m.TaxDeltaInd = v);
+            AddLine(lines, m.TaxDeltaOff, true, v => m.TaxDeltaOff = v);
+
+            float excess = 0f;
+            for (int i = 0; i < lines.Count; i++) excess += lines[i].Excess;
+
+            while (excess > tolerated && lines.Count > 0)
+            {
+                // Choose a line to soften, weighted by how maxed out it is.
+                float roll = (float)ElectionEngine.Rng.NextDouble() * excess;
+                int pick = 0;
+                while (pick < lines.Count - 1 && roll >= lines[pick].Excess)
+                {
+                    roll -= lines[pick].Excess;
+                    pick++;
+                }
+
+                PlatformLine line = lines[pick];
+                lines.RemoveAt(pick);
+                excess -= line.Excess;
+
+                int believable = line.IsTax
+                    ? (int)Grievances.BelievableTaxDelta
+                    : (int)Grievances.BelievableBudgetDelta;
+                int magnitude = (int)(believable * (0.4f + 0.6f * (float)ElectionEngine.Rng.NextDouble()));
+                line.Set(line.Value < 0 ? -magnitude : magnitude);
+            }
+        }
+
+        private static void AddLine(List<PlatformLine> lines, int value, bool isTax, Action<int> set)
+        {
+            float excess = isTax
+                ? Grievances.GetTaxExcess(value)
+                : Grievances.GetBudgetExcess(value);
+            if (excess <= 0f) return;
+            lines.Add(new PlatformLine { Value = value, Excess = excess, IsTax = isTax, Set = set });
         }
 
         /// <summary>

@@ -107,13 +107,19 @@ namespace PoliticsMod
 
             // --- Utility buttons ----------------------------------------
             var utilGroup = helper.AddGroup(L10n.T(L10nKeys.Settings_Group_Utilities));
-            utilGroup.AddCheckbox(L10n.T(L10nKeys.Settings_SplitArchives),
+            var splitArchives = (UICheckBox)utilGroup.AddCheckbox(L10n.T(L10nKeys.Settings_SplitArchives),
                 ModSettings.SplitArchivesAtNextElection,
                 v =>
                 {
                     ModSettings.SplitArchivesAtNextElection = v;
                     ModSettings.Save();
                 });
+            // The game keeps the settings panel around, so the box has to pick
+            // up the flag being cleared by the election.
+            splitArchives.eventVisibilityChanged += (c, visible) =>
+            {
+                if (visible) c.isChecked = ModSettings.SplitArchivesAtNextElection;
+            };
             utilGroup.AddButton(L10n.T(L10nKeys.Settings_OpenElectionsPanel), () => {
                 if (PoliticsPanel.Instance != null)
                 {

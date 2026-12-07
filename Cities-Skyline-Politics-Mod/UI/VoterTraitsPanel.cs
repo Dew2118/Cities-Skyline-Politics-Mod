@@ -202,14 +202,22 @@ namespace PoliticsMod
                 "How much of the drawn bounce a fully charismatic leader keeps.");
             y += 6f;
             y = AddSection("Leadership change and fatigue", y);
-            y = AddCustomRow(y, "Fatigue x: forced out", 0.5f, 3f, 0.05f,
+            y = AddCustomRow(y, "PM fatigue x: forced", 0.5f, 3f, 0.05f,
                 () => TrendSettings.ForcedOutFatigueMultiplier, v => TrendSettings.ForcedOutFatigueMultiplier = v,
                 "0.00",
-                "A government party's incumbent fatigue is multiplied by this when its leader is forced out.");
-            y = AddCustomRow(y, "Fatigue x: resigned", 0.5f, 3f, 0.05f,
+                "The PM party's incumbent fatigue is multiplied by this when the PM is forced out.");
+            y = AddCustomRow(y, "PM fatigue x: resigned", 0.5f, 3f, 0.05f,
                 () => TrendSettings.ResignedFatigueMultiplier, v => TrendSettings.ResignedFatigueMultiplier = v,
                 "0.00",
-                "A government party's incumbent fatigue is multiplied by this when its leader resigns.");
+                "The PM party's incumbent fatigue is multiplied by this when the PM resigns.");
+            y = AddCustomRow(y, "Partner x: forced out", 0.5f, 3f, 0.05f,
+                () => TrendSettings.PartnerForcedOutFatigueMultiplier, v => TrendSettings.PartnerForcedOutFatigueMultiplier = v,
+                "0.00",
+                "A non-PM government party's incumbent fatigue is multiplied by this when its leader is forced out. Opposition parties are unaffected.");
+            y = AddCustomRow(y, "Partner x: resigned", 0.5f, 3f, 0.05f,
+                () => TrendSettings.PartnerResignedFatigueMultiplier, v => TrendSettings.PartnerResignedFatigueMultiplier = v,
+                "0.00",
+                "A non-PM government party's incumbent fatigue is multiplied by this when its leader resigns. Opposition parties are unaffected.");
             y = AddPointsRow(y, "Failed spill: min", 0f, 50f, 0.5f,
                 () => TrendSettings.FailedSpillMin, v => TrendSettings.FailedSpillMin = v,
                 "Smallest number of fatigue points a failed leadership spill adds to the party.");
@@ -221,9 +229,16 @@ namespace PoliticsMod
             _buildPage = 2;
             y = 100f;
             y = AddSection("Fatigue", y);
-            y = AddPointsRow(y, "Incumbent fatigue", 0f, 100f, 0.5f,
-                () => TrendSettings.IncumbentFatiguePerUnit, v => TrendSettings.IncumbentFatiguePerUnit = v,
-                "Points of fatigue a government builds up over 2.5 terms in office.");
+            y = AddCustomRow(y, "Incumbent fatigue", 0f, 100f / TrendSettings.FatigueLoadTerms, 0.2f,
+                () => TrendSettings.IncumbentFatiguePerUnit * 100f / TrendSettings.FatigueLoadTerms,
+                v => TrendSettings.IncumbentFatiguePerUnit = v * TrendSettings.FatigueLoadTerms / 100f,
+                "0.0",
+                "Points of fatigue a government builds up per full term in office.");
+            y = AddCustomRow(y, "Fatigue reclaimed in opposition", 0f, 100f, 5f,
+                () => TrendSettings.FatigueHealPerTerm * 100f,
+                v => TrendSettings.FatigueHealPerTerm = v / 100f,
+                "0'%'",
+                "Percentage of a full " + TrendSettings.FatigueLoadTerms + "-term load of incumbent fatigue that a party recovers for each full term it spends out of government.");
             y = AddPointsRow(y, "Leader fatigue", 0f, 50f, 0.5f,
                 () => TrendSettings.LeaderFatiguePerTerm, v => TrendSettings.LeaderFatiguePerTerm = v,
                 "Points of fatigue a mid-charisma leader builds up per full term.");
@@ -302,29 +317,33 @@ namespace PoliticsMod
 
             // Page buttons, bottom left
             string[] pageNames = { "Voter traits", "Leaders", "Trends", "Campaign AI" };
+            float[] pageWidths = { 94f, 68f, 66f, 94f };
+            float pageX = 15f;
             for (int i = 0; i < pageNames.Length; i++)
             {
                 int pageIndex = i;
                 var pageButton = AddUIComponent<UIButton>();
                 pageButton.text = pageNames[i];
-                pageButton.size = new Vector2(105, 28);
-                pageButton.relativePosition = new Vector3(15 + i * 110, height - 40);
+                pageButton.size = new Vector2(pageWidths[i], 28f);
+                pageButton.relativePosition = new Vector3(pageX, height - 40f);
                 pageButton.normalBgSprite = "ButtonMenu";
                 pageButton.hoveredBgSprite = "ButtonMenuHovered";
                 pageButton.pressedBgSprite = "ButtonMenuPressed";
                 pageButton.textScale = 0.8f;
                 pageButton.eventClick += (c, p) => ShowPage(pageIndex);
                 _pageButtons.Add(pageButton);
+                pageX += pageWidths[i] + 5f;
             }
 
             // Reset button
             var reset = AddUIComponent<UIButton>();
             reset.text = L10n.T(L10nKeys.VoterTraits_Reset);
-            reset.size = new Vector2(180, 28);
-            reset.relativePosition = new Vector3(width - 200, height - 40);
+            reset.size = new Vector2(175f, 28f);
+            reset.relativePosition = new Vector3(width - 190f, height - 40f);
             reset.normalBgSprite = "ButtonMenu";
             reset.hoveredBgSprite = "ButtonMenuHovered";
             reset.pressedBgSprite = "ButtonMenuPressed";
+            reset.textScale = 0.8f;
             reset.textColor = Color.white;
             reset.eventClick += (c, p) =>
             {

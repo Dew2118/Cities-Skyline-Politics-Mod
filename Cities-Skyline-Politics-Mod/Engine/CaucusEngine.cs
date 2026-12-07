@@ -639,10 +639,17 @@ namespace PoliticsMod
             // Only a government party's incumbent fatigue is multiplied; an
             // opposition party's leader change leaves its fatigue alone.
             var st = PoliticsState.Instance;
+            bool isPmParty = st != null && isGovernmentParty &&
+                st.CoalitionPartyIds != null && st.CoalitionPartyIds.Count > 0 &&
+                st.CoalitionPartyIds[0] == partyId;
             if (st != null && isGovernmentParty && partyId >= 0 &&
                 partyId < st.IncumbentFatigue.Length)
-                st.IncumbentFatigue[partyId] = Mathf.Max(0f, st.IncumbentFatigue[partyId]) *
-                    (forcedOut ? TrendSettings.ForcedOutFatigueMultiplier : TrendSettings.ResignedFatigueMultiplier);
+            {
+                float fatigueMult = isPmParty
+                    ? (forcedOut ? TrendSettings.ForcedOutFatigueMultiplier : TrendSettings.ResignedFatigueMultiplier)
+                    : (forcedOut ? TrendSettings.PartnerForcedOutFatigueMultiplier : TrendSettings.PartnerResignedFatigueMultiplier);
+                st.IncumbentFatigue[partyId] = Mathf.Max(0f, st.IncumbentFatigue[partyId]) * fatigueMult;
+            }
 
             bool leadsGovernment = st != null && st.Phase == ElectionPhase.Governing &&
                 ElectionEngine.GetCoalitionLeadPartyId() == partyId;

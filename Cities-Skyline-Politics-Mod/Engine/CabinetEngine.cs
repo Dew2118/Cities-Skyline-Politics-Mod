@@ -1151,17 +1151,15 @@ namespace PoliticsMod
             return seniorityScore + representationScore;
         }
 
-        public static List<MemberOfParliament> GetAppointmentCandidatesForParty(
+        private static List<MemberOfParliament> GetRankedCandidatesForParty(
             int partyId,
-            MinistryRole role,
-            int limit,
-            HashSet<long> excludedMpKeys = null,
-            int[] stagedFactionPosts = null,
-            int[] stagedFactionPrestige = null)
+            HashSet<long> excludedMpKeys,
+            int[] stagedFactionPosts,
+            int[] stagedFactionPrestige)
         {
             var candidates = new List<MemberOfParliament>();
             PartyCaucus caucus = CaucusEngine.GetCaucus(partyId);
-            if (caucus?.Members == null || limit <= 0) return candidates;
+            if (caucus?.Members == null) return candidates;
 
             // Pre-cache the 3 faction leaders and 3 faction representation scores ONCE before sorting!
             var factionLeaderIds = new int[3];
@@ -1202,10 +1200,92 @@ namespace PoliticsMod
                 return cmp != 0 ? cmp : left.Id.CompareTo(right.Id);
             });
 
+            return candidates;
+        }
+
+        public static List<MemberOfParliament> GetAppointmentCandidatesForParty(
+            int partyId,
+            MinistryRole role,
+            int limit,
+            HashSet<long> excludedMpKeys = null,
+            int[] stagedFactionPosts = null,
+            int[] stagedFactionPrestige = null)
+        {
+            if (limit <= 0) return new List<MemberOfParliament>();
+
+            List<MemberOfParliament> candidates = GetRankedCandidatesForParty(
+                partyId, excludedMpKeys, stagedFactionPosts, stagedFactionPrestige);
+
             if (candidates.Count > limit)
                 candidates.RemoveRange(limit, candidates.Count - limit);
 
             return candidates;
+        }
+
+        public static void GetAppointmentCandidatesForPartyWithFactionCoverage(
+            int partyId,
+            MinistryRole role,
+            int limit,
+            out List<MemberOfParliament> rankedCandidates,
+            out List<MemberOfParliament> tokenFactionCandidates,
+            HashSet<long> excludedMpKeys = null,
+            int[] stagedFactionPosts = null,
+            int[] stagedFactionPrestige = null)
+        {
+            rankedCandidates = new List<MemberOfParliament>();
+            tokenFactionCandidates = new List<MemberOfParliament>();
+            if (limit <= 0) return;
+
+            List<MemberOfParliament> allCandidates = GetRankedCandidatesForParty(
+                partyId, excludedMpKeys, stagedFactionPosts, stagedFactionPrestige);
+            if (allCandidates.Count == 0) return;
+
+            int topCount = Math.Min(limit, allCandidates.Count);
+            bool[] covered = new bool[3];
+            int[] factionCounts = new int[3];
+            for (int i = 0; i < topCount; i++)
+            {
+                MemberOfParliament mp = allCandidates[i];
+                rankedCandidates.Add(mp);
+                int fId = Mathf.Clamp(mp.FactionId, 0, 2);
+                covered[fId] = true;
+                factionCounts[fId]++;
+            }
+
+            if (allCandidates.Count <= limit || (covered[0] && covered[1] && covered[2]))
+                return;
+
+            for (int i = topCount; i < allCandidates.Count; i++)
+            {
+                MemberOfParliament mp = allCandidates[i];
+                int fId = Mathf.Clamp(mp.FactionId, 0, 2);
+                if (!covered[fId])
+                {
+                    covered[fId] = true;
+                    tokenFactionCandidates.Add(mp);
+                    if (covered[0] && covered[1] && covered[2]) break;
+                }
+            }
+
+            if (tokenFactionCandidates.Count == 0) return;
+
+            int toDrop = rankedCandidates.Count + tokenFactionCandidates.Count - limit;
+            // Drop lowest-ranked redundant-faction picks first so no covered faction is lost.
+            for (int i = rankedCandidates.Count - 1; i >= 0 && toDrop > 0; i--)
+            {
+                int fId = Mathf.Clamp(rankedCandidates[i].FactionId, 0, 2);
+                if (factionCounts[fId] > 1)
+                {
+                    rankedCandidates.RemoveAt(i);
+                    factionCounts[fId]--;
+                    toDrop--;
+                }
+            }
+            while (toDrop > 0 && rankedCandidates.Count > 0)
+            {
+                rankedCandidates.RemoveAt(rankedCandidates.Count - 1);
+                toDrop--;
+            }
         }
         public static void OnLeaderChanged(PartyCaucus caucus,
             MemberOfParliament formerLeader, MemberOfParliament newLeader,

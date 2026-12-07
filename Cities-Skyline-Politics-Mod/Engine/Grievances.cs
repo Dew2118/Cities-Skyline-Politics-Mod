@@ -15,11 +15,11 @@ namespace PoliticsMod
         // Believability: voters discount a party whose budget and tax promises are maxed out.
         public const float BelievabilityPenaltyMultiplier = 1.0f;
         public const float BelievabilityWeight = 0.35f;
-        private const float BelievableBudgetDelta = 20f;
+        internal const float BelievableBudgetDelta = 20f;
         private const float BudgetSliderMax = 30f;
-        private const float BelievableTaxDelta = 4f;
+        internal const float BelievableTaxDelta = 4f;
         private const float TaxSliderMax = 10f;
-        private const float OverpromiseFreeLines = 1f;
+        internal const float OverpromiseFreeLines = 1f;
         private const float OverpromiseSpanLines = 2f;
 
         internal struct SharedVoteContext
@@ -58,21 +58,23 @@ namespace PoliticsMod
 
                 if (isGovt)
                 {
-                    // The government as a whole tires at 1.0 per 2.5 terms, with
-                    // no ceiling, split between its parties by share of coalition seats.
+                    // The government as a whole tires at 1.0 per FatigueLoadTerms
+                    // terms, with no ceiling, split between its parties by share
+                    // of coalition seats.
                     float seatShare = coalitionSeats > 0 && i < st.CurrentSeats.Length
                         ? (float)Math.Max(0, st.CurrentSeats[i]) / coalitionSeats
                         : 1f / Math.Max(1, st.CoalitionPartyIds.Count);
-                    float dailyFatigueRate = seatShare / (2.5f * termLength);
+                    float dailyFatigueRate = seatShare / (TrendSettings.FatigueLoadTerms * termLength);
 
                     st.IncumbentFatigue[i] = Mathf.Max(0f, st.IncumbentFatigue[i] + dailyFatigueRate * dayDelta);
                 }
                 else
                 {
-                    // Out of government, a full 2.5-term load of fatigue wears off
-                    // linearly in one term, and recorded breaches fade with it.
+                    // Out of government, fatigue wears off linearly at
+                    // FatigueHealPerTerm loads per term, and recorded breaches
+                    // fade with it.
                     float promisesHealingRate = st.BrokenPromises[i] / termLength;
-                    float fatigueHealingRate = 1.0f / termLength;
+                    float fatigueHealingRate = TrendSettings.FatigueHealPerTerm / termLength;
 
                     st.BrokenPromises[i] = Mathf.Max(0, (int)(st.BrokenPromises[i] - promisesHealingRate * dayDelta));
                     st.IncumbentFatigue[i] = Mathf.Max(0f, st.IncumbentFatigue[i] - fatigueHealingRate * dayDelta);
@@ -299,13 +301,13 @@ namespace PoliticsMod
             return Mathf.Clamp01((excess - OverpromiseFreeLines) / OverpromiseSpanLines);
         }
 
-        private static float GetBudgetExcess(int budgetDelta)
+        internal static float GetBudgetExcess(int budgetDelta)
         {
             return Mathf.Max(0f, (Mathf.Abs(budgetDelta) - BelievableBudgetDelta) /
                 (BudgetSliderMax - BelievableBudgetDelta));
         }
 
-        private static float GetTaxExcess(int taxDelta)
+        internal static float GetTaxExcess(int taxDelta)
         {
             return Mathf.Max(0f, (Mathf.Abs(taxDelta) - BelievableTaxDelta) /
                 (TaxSliderMax - BelievableTaxDelta));

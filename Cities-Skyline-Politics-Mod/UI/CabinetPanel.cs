@@ -751,13 +751,27 @@ namespace PoliticsMod
             int[] stagedPrestige;
             GetStagedFactionCountsForParty(playerPartyId, out stagedPosts, out stagedPrestige);
 
-            List<MemberOfParliament> primaryCandidates =
-                CabinetEngine.GetAppointmentCandidatesForParty(
-                    playerPartyId, role, 5, excludedFromShortlist, stagedPosts, stagedPrestige);
+            List<MemberOfParliament> primaryCandidates;
+            List<MemberOfParliament> tokenFactionCandidates;
+            CabinetEngine.GetAppointmentCandidatesForPartyWithFactionCoverage(
+                playerPartyId, role, 5,
+                out primaryCandidates, out tokenFactionCandidates,
+                excludedFromShortlist, stagedPosts, stagedPrestige);
             for (int i = 0; i < primaryCandidates.Count; i++)
             {
                 AddCandidateButton(primaryCandidates[i], 8f, y, 735f);
                 y += 29f;
+            }
+            if (tokenFactionCandidates.Count > 0)
+            {
+                AddPickerLabel(y, Config.Parties[playerPartyId].ShortName +
+                    " — other faction options (best available pick)");
+                y += 23f;
+                for (int i = 0; i < tokenFactionCandidates.Count; i++)
+                {
+                    AddCandidateButton(tokenFactionCandidates[i], 8f, y, 735f);
+                    y += 29f;
+                }
             }
 
             bool hasPartners = false;
@@ -795,7 +809,7 @@ namespace PoliticsMod
                 y += 32f;
             }
 
-            if (primaryCandidates.Count == 0 && !hasPartners)
+            if (primaryCandidates.Count == 0 && tokenFactionCandidates.Count == 0 && !hasPartners)
                 AddPickerLabel(y, "No eligible MPs are available for this post.");
         }
 
